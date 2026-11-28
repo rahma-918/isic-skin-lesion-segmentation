@@ -231,3 +231,8 @@ data/
 *.pth
 *.pt
 checkpoints/
+
+data/
+*.pth
+*.pt
+checkpoints/
