@@ -1,0 +1,3 @@
+Modèle,Dice (test),IoU (test),Paramètres (M)
+U-Net classique,0.8933,0.8285,7.703
+ResNet34 U-Net,0.9406,0.8955,24.4527

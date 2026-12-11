@@ -12,7 +12,7 @@ class DiceLoss(nn.Module):
         probs = torch.sigmoid(logits)
         probs = probs.view(-1)
         targets = targets.view(-1)
-        
+
         intersection = (probs * targets).sum()
         dice = (2. * intersection + self.smooth) / (probs.sum() + targets.sum() + self.smooth)
         return 1 - dice
